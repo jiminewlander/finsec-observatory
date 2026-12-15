@@ -1,0 +1,2 @@
+# Evidence classification
+E1 independent authorized technical verification; E2 applicable independent audit or regulatory evidence; E3 institutional attestation; E4 third-party reports; E5 secondary reporting; E6 unverified or AI-generated claims. Tier alone never establishes sufficiency. E6 cannot support a result. Distinguish verified, attested, unknown, not satisfied and not applicable. Unknown is not failure. Public MVP shows evidence profiles only; no real scores.
