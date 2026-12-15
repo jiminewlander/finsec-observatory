@@ -1,0 +1,38 @@
+[
+  {
+    "id": "CRYPTO",
+    "name": "Encryption in transit",
+    "reference": "NIST SP 800-53 SC-8, SC-13",
+    "weight": 25
+  },
+  {
+    "id": "IDENTITY",
+    "name": "Identity and transaction protection",
+    "reference": "NIST SP 800-53 IA-2",
+    "weight": 20
+  },
+  {
+    "id": "APP",
+    "name": "Application security",
+    "reference": "OWASP ASVS",
+    "weight": 15
+  },
+  {
+    "id": "RESILIENCE",
+    "name": "Backup and recovery",
+    "reference": "NIST SP 800-53 CP-9, CP-10",
+    "weight": 15
+  },
+  {
+    "id": "GOV",
+    "name": "Independent audit assurance",
+    "reference": "NIST SP 800-53 CA-2",
+    "weight": 15
+  },
+  {
+    "id": "PQC",
+    "name": "Post-quantum readiness",
+    "reference": "NIST PQC project",
+    "weight": 10
+  }
+]
