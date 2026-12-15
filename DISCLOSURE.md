@@ -1,0 +1,3 @@
+# Coordinated disclosure (draft)
+
+Validate potential findings without unauthorized testing. Contact the institution privately through its published security channel. Target acknowledgment within 7 days, response within 30 days, and remediation within 90 days, adjusted to risk and circumstances. Offer factual review and correction. Escalate through appropriate coordinators or regulators when warranted. Deadlines never automatically authorize publication. Require human safety and legal review of sanitized outputs; withhold exploitable details and sensitive evidence. Do not post findings in public issues.
